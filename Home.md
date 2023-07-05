@@ -1,1 +1,1 @@
-Welcome to the pawprotector wiki!
+# Welcome to the pawprotector wiki!

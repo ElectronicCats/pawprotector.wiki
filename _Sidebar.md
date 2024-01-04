@@ -15,10 +15,6 @@
   * [TPS2514A](https://github.com/ElectronicCats/pawprotector/wiki/3.-Understanding-Paw-Protector#tps2514a)
   * [TPD2E001](https://github.com/ElectronicCats/pawprotector/wiki/3.-Understanding-Paw-Protector#tpd2e001)
 
-* [**First Steps**](https://github.com/ElectronicCats/michi/wiki/4.-First-Steps-with-Arduino)
-  * [Install Arduino IDE](https://github.com/ElectronicCats/michi/wiki/4.-First-Steps-with-Arduino#install-arduino-ide)
-  * [Install Michi package](https://github.com/ElectronicCats/michi/wiki/4.-First-Steps-with-Arduino#installation-instructions)
-
 * [**Example**](https://github.com/ElectronicCats/pawprotector/wiki/4.-Example)
   * [Using the Paw Protector](https://github.com/ElectronicCats/pawprotector/wiki/4.-Example#using-the-paw-protector)
 
